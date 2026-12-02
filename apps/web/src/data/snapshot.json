@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T04:25:44.934Z",
+  "generatedAt": "2026-12-02T04:25:44.934Z",
   "offers": [
     {
       "id": "atlassian-certificate-holder-ach-credentials",
@@ -7026,11 +7026,23 @@
         "windowEnd": "2026-12-03",
         "windowStart": "2026-12-01"
       }
+    },
+    {
+      "eventId": "01M8TFGRREPWWQHXA409BWADEB",
+      "type": "offer.expiring",
+      "occurredAt": "2026-12-02T04:17:03.246Z",
+      "offerId": "nvidia-gtc-washington-d-c-2026-free-certification-exams-2026",
+      "payload": {
+        "daysLeft": 1,
+        "name": "NVIDIA GTC Washington, D.C. 2026: free certification exams",
+        "vendor": "NVIDIA",
+        "windowEnd": "2026-12-03"
+      }
     }
   ],
   "meta": {
-    "lastPollAt": "2026-12-01T04:07:33.860Z",
-    "lastStatusRunAt": "2026-12-01T04:17:08.428Z",
+    "lastPollAt": "2026-12-02T04:07:33.676Z",
+    "lastStatusRunAt": "2026-12-02T04:17:07.685Z",
     "sourceHealth": {
       "total": 35,
       "unhealthy": 0
