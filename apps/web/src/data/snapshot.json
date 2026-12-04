@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:25:44.934Z",
+  "generatedAt": "2026-12-04T04:25:45.023Z",
   "offers": [
     {
       "id": "atlassian-certificate-holder-ach-credentials",
@@ -3127,7 +3127,7 @@
       "regions": "In person in Washington, D.C., USA.",
       "windowStart": "2026-12-01",
       "windowEnd": "2026-12-03",
-      "status": "active",
+      "status": "expired",
       "recurring": {
         "isRecurring": true,
         "cadence": "yearly",
@@ -3142,7 +3142,7 @@
       "notes": "Which pass is required and how to book are not yet on the page. Re-check once exam sessions are listed.",
       "addedBy": "scan",
       "addedAt": "2026-10-03",
-      "updatedAt": "2026-12-01T04:17:07.504Z"
+      "updatedAt": "2026-12-04T04:17:03.343Z"
     },
     {
       "id": "openai-academy-certificates",
@@ -7038,11 +7038,22 @@
         "vendor": "NVIDIA",
         "windowEnd": "2026-12-03"
       }
+    },
+    {
+      "eventId": "01M8ZMA6VFX0V1XGKR6H6D0EW9",
+      "type": "offer.expired",
+      "occurredAt": "2026-12-04T04:17:03.343Z",
+      "offerId": "nvidia-gtc-washington-d-c-2026-free-certification-exams-2026",
+      "payload": {
+        "name": "NVIDIA GTC Washington, D.C. 2026: free certification exams",
+        "vendor": "NVIDIA",
+        "windowEnd": "2026-12-03"
+      }
     }
   ],
   "meta": {
-    "lastPollAt": "2026-12-02T04:07:33.676Z",
-    "lastStatusRunAt": "2026-12-02T04:17:07.685Z",
+    "lastPollAt": "2026-12-04T04:07:36.334Z",
+    "lastStatusRunAt": "2026-12-04T04:17:07.600Z",
     "sourceHealth": {
       "total": 35,
       "unhealthy": 0
