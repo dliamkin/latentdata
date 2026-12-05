@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T04:25:45.023Z",
+  "generatedAt": "2026-12-05T04:25:44.827Z",
   "offers": [
     {
       "id": "atlassian-certificate-holder-ach-credentials",
@@ -7049,11 +7049,23 @@
         "vendor": "NVIDIA",
         "windowEnd": "2026-12-03"
       }
+    },
+    {
+      "eventId": "01M926PXQHPGYY0D36G1T2M6J3",
+      "type": "offer.expiring",
+      "occurredAt": "2026-12-05T04:17:03.217Z",
+      "offerId": "snowflake-uk-get-tech-certified-2026",
+      "payload": {
+        "daysLeft": 3,
+        "name": "Snowflake UK Get Tech Certified programme (with DSIT)",
+        "vendor": "Snowflake",
+        "windowEnd": "2026-12-08"
+      }
     }
   ],
   "meta": {
-    "lastPollAt": "2026-12-04T04:07:36.334Z",
-    "lastStatusRunAt": "2026-12-04T04:17:07.600Z",
+    "lastPollAt": "2026-12-05T04:07:37.614Z",
+    "lastStatusRunAt": "2026-12-05T04:17:08.523Z",
     "sourceHealth": {
       "total": 35,
       "unhealthy": 0
