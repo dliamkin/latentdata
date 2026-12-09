@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T04:25:44.892Z",
+  "generatedAt": "2026-12-09T04:25:44.884Z",
   "offers": [
     {
       "id": "atlassian-certificate-holder-ach-credentials",
@@ -4024,7 +4024,7 @@
       "regions": "UK residents; in-person training in London/Manchester",
       "windowStart": null,
       "windowEnd": "2026-12-08",
-      "status": "active",
+      "status": "expired",
       "recurring": {
         "isRecurring": true,
         "cadence": "annual",
@@ -4039,7 +4039,7 @@
       "notes": "",
       "addedBy": "manual",
       "addedAt": "2026-09-29",
-      "updatedAt": "2026-10-03T16:28:01.565Z"
+      "updatedAt": "2026-12-09T04:17:03.280Z"
     },
     {
       "id": "syracuse-university-ivmf-onward-to-opportunity-o2o-one-free",
@@ -7073,11 +7073,22 @@
         "vendor": "Snowflake",
         "windowEnd": "2026-12-08"
       }
+    },
+    {
+      "eventId": "01M9CG9SSGB071SZZX71HGF0NY",
+      "type": "offer.expired",
+      "occurredAt": "2026-12-09T04:17:03.280Z",
+      "offerId": "snowflake-uk-get-tech-certified-2026",
+      "payload": {
+        "name": "Snowflake UK Get Tech Certified programme (with DSIT)",
+        "vendor": "Snowflake",
+        "windowEnd": "2026-12-08"
+      }
     }
   ],
   "meta": {
-    "lastPollAt": "2026-12-07T04:07:35.330Z",
-    "lastStatusRunAt": "2026-12-07T04:17:06.989Z",
+    "lastPollAt": "2026-12-09T04:07:39.670Z",
+    "lastStatusRunAt": "2026-12-09T04:17:08.927Z",
     "sourceHealth": {
       "total": 35,
       "unhealthy": 0
