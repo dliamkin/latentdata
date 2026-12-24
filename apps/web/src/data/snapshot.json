@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T04:25:44.884Z",
+  "generatedAt": "2026-12-24T04:25:44.846Z",
   "offers": [
     {
       "id": "atlassian-certificate-holder-ach-credentials",
@@ -7084,13 +7084,49 @@
         "vendor": "Snowflake",
         "windowEnd": "2026-12-08"
       }
+    },
+    {
+      "eventId": "01MAK48JMZAHTH1ZVWB4H8NQX1",
+      "type": "offer.expiring",
+      "occurredAt": "2026-12-24T04:17:03.135Z",
+      "offerId": "oracle-ai-world-2026-attendee-exams",
+      "payload": {
+        "daysLeft": 7,
+        "name": "Oracle AI World 2026 attendee benefit — up to 3 free exam attempts",
+        "vendor": "Oracle",
+        "windowEnd": "2026-12-31"
+      }
+    },
+    {
+      "eventId": "01MAK48K83679TMA1D2WRNC0SZ",
+      "type": "offer.expiring",
+      "occurredAt": "2026-12-24T04:17:03.747Z",
+      "offerId": "sap-teched-2026-attendee-offer-25-off-sap-certification-2026",
+      "payload": {
+        "daysLeft": 7,
+        "name": "SAP TechEd 2026 attendee offer: 25% off SAP Certification",
+        "vendor": "SAP",
+        "windowEnd": "2026-12-31"
+      }
+    },
+    {
+      "eventId": "01MAK48KNWH3819EXA7ZAPE6AV",
+      "type": "offer.expiring",
+      "occurredAt": "2026-12-24T04:17:04.188Z",
+      "offerId": "university-of-helsinki-python-programming-mooc-2026",
+      "payload": {
+        "daysLeft": 7,
+        "name": "Python Programming MOOC 2026",
+        "vendor": "University of Helsinki",
+        "windowEnd": "2026-12-31"
+      }
     }
   ],
   "meta": {
-    "lastPollAt": "2026-12-09T04:07:39.670Z",
-    "lastStatusRunAt": "2026-12-09T04:17:08.927Z",
+    "lastPollAt": "2026-12-24T04:07:38.213Z",
+    "lastStatusRunAt": "2026-12-24T04:17:12.710Z",
     "sourceHealth": {
-      "total": 35,
+      "total": 34,
       "unhealthy": 0
     }
   }
