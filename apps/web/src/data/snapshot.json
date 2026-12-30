@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T04:25:44.768Z",
+  "generatedAt": "2026-12-30T04:25:45.009Z",
   "offers": [
     {
       "id": "atlassian-certificate-holder-ach-credentials",
@@ -6131,17 +6131,6 @@
   ],
   "events": [
     {
-      "eventId": "01M3TTW6Y1BZ21ZXDWBEY7D0AJ",
-      "type": "offer.expired",
-      "occurredAt": "2026-10-01T04:17:03.425Z",
-      "offerId": "aws-aif2cloud-2026",
-      "payload": {
-        "name": "AWS Cloud Practitioner free after AI Practitioner (AIF2CLOUD)",
-        "vendor": "AWS",
-        "windowEnd": "2026-09-30"
-      }
-    },
-    {
       "eventId": "01M407QQP07S5TJE6514G3QDJ4",
       "type": "offer.discovered",
       "occurredAt": "2026-10-03T06:38:00.384Z",
@@ -7156,11 +7145,47 @@
         "vendor": "University of Helsinki",
         "windowEnd": "2026-12-31"
       }
+    },
+    {
+      "eventId": "01MB2JMWQ3GMJXCKPQC8TV1GS9",
+      "type": "offer.expiring",
+      "occurredAt": "2026-12-30T04:17:03.203Z",
+      "offerId": "oracle-ai-world-2026-attendee-exams",
+      "payload": {
+        "daysLeft": 1,
+        "name": "Oracle AI World 2026 attendee benefit — up to 3 free exam attempts",
+        "vendor": "Oracle",
+        "windowEnd": "2026-12-31"
+      }
+    },
+    {
+      "eventId": "01MB2JMXC3EWAPGXBSV4PR0DWS",
+      "type": "offer.expiring",
+      "occurredAt": "2026-12-30T04:17:03.875Z",
+      "offerId": "sap-teched-2026-attendee-offer-25-off-sap-certification-2026",
+      "payload": {
+        "daysLeft": 1,
+        "name": "SAP TechEd 2026 attendee offer: 25% off SAP Certification",
+        "vendor": "SAP",
+        "windowEnd": "2026-12-31"
+      }
+    },
+    {
+      "eventId": "01MB2JMXTGAHKTGTE6DVPXQNFS",
+      "type": "offer.expiring",
+      "occurredAt": "2026-12-30T04:17:04.336Z",
+      "offerId": "university-of-helsinki-python-programming-mooc-2026",
+      "payload": {
+        "daysLeft": 1,
+        "name": "Python Programming MOOC 2026",
+        "vendor": "University of Helsinki",
+        "windowEnd": "2026-12-31"
+      }
     }
   ],
   "meta": {
-    "lastPollAt": "2026-12-28T04:07:37.412Z",
-    "lastStatusRunAt": "2026-12-28T04:17:12.579Z",
+    "lastPollAt": "2026-12-30T04:07:38.053Z",
+    "lastStatusRunAt": "2026-12-30T04:17:13.241Z",
     "sourceHealth": {
       "total": 34,
       "unhealthy": 0
