@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T04:25:45.009Z",
+  "generatedAt": "2027-01-01T04:25:44.848Z",
   "offers": [
     {
       "id": "atlassian-certificate-holder-ach-credentials",
@@ -3212,7 +3212,7 @@
       "regions": "In-person general attendees and sponsors (Las Vegas, 2026-10-25 to 2026-10-28); excludes booth staff, speakers, media, Executive Summit, On Air",
       "windowStart": "2026-06-09",
       "windowEnd": "2026-12-31",
-      "status": "active",
+      "status": "expired",
       "recurring": {
         "isRecurring": true,
         "cadence": "annual (Oracle AI World / CloudWorld, Oct)",
@@ -3227,7 +3227,7 @@
       "notes": "Only free if you already hold a pass.",
       "addedBy": "manual",
       "addedAt": "2026-09-29",
-      "updatedAt": "2026-10-03T16:28:01.565Z"
+      "updatedAt": "2027-01-01T04:17:03.415Z"
     },
     {
       "id": "oracle-foundations-free",
@@ -3807,7 +3807,7 @@
       "regions": "Global",
       "windowStart": "2026-08-18",
       "windowEnd": "2026-12-31",
-      "status": "active",
+      "status": "expired",
       "recurring": {
         "isRecurring": true,
         "cadence": "yearly",
@@ -3822,7 +3822,7 @@
       "notes": "Whether free virtual registration qualifies, or only paid in-person passes, was not stated on the page; if only paid, costToYou should be purchase-first. The list price of the booking was not checked.",
       "addedBy": "scan",
       "addedAt": "2026-10-03",
-      "updatedAt": "2026-10-03T21:15:13.822Z"
+      "updatedAt": "2027-01-01T04:17:03.496Z"
     },
     {
       "id": "scholarhat-asp-net-core-free-course-with-certificate",
@@ -4149,7 +4149,7 @@
       "regions": "Global",
       "windowStart": null,
       "windowEnd": "2026-12-31",
-      "status": "active",
+      "status": "expired",
       "recurring": {
         "isRecurring": true,
         "cadence": "yearly",
@@ -4164,7 +4164,7 @@
       "notes": "Whether a certificate is issued, and whether it is free, was not confirmed. Dismiss unless the course's FAQ says so.",
       "addedBy": "scan",
       "addedAt": "2026-10-03",
-      "updatedAt": "2026-10-03T06:48:03.688Z"
+      "updatedAt": "2027-01-01T04:17:03.555Z"
     },
     {
       "id": "yes-microsoft-ai-skills-south-africa-2026",
@@ -7181,11 +7181,44 @@
         "vendor": "University of Helsinki",
         "windowEnd": "2026-12-31"
       }
+    },
+    {
+      "eventId": "01MB7QEAXQ4327GEMFD2X5N0FF",
+      "type": "offer.expired",
+      "occurredAt": "2027-01-01T04:17:03.415Z",
+      "offerId": "oracle-ai-world-2026-attendee-exams",
+      "payload": {
+        "name": "Oracle AI World 2026 attendee benefit — up to 3 free exam attempts",
+        "vendor": "Oracle",
+        "windowEnd": "2026-12-31"
+      }
+    },
+    {
+      "eventId": "01MB7QEB082A2FSYKTCGY7HRV8",
+      "type": "offer.expired",
+      "occurredAt": "2027-01-01T04:17:03.496Z",
+      "offerId": "sap-teched-2026-attendee-offer-25-off-sap-certification-2026",
+      "payload": {
+        "name": "SAP TechEd 2026 attendee offer: 25% off SAP Certification",
+        "vendor": "SAP",
+        "windowEnd": "2026-12-31"
+      }
+    },
+    {
+      "eventId": "01MB7QEB2376DBW08Y71GPGAKH",
+      "type": "offer.expired",
+      "occurredAt": "2027-01-01T04:17:03.555Z",
+      "offerId": "university-of-helsinki-python-programming-mooc-2026",
+      "payload": {
+        "name": "Python Programming MOOC 2026",
+        "vendor": "University of Helsinki",
+        "windowEnd": "2026-12-31"
+      }
     }
   ],
   "meta": {
-    "lastPollAt": "2026-12-30T04:07:38.053Z",
-    "lastStatusRunAt": "2026-12-30T04:17:13.241Z",
+    "lastPollAt": "2027-01-01T04:07:33.500Z",
+    "lastStatusRunAt": "2027-01-01T04:17:11.754Z",
     "sourceHealth": {
       "total": 34,
       "unhealthy": 0
